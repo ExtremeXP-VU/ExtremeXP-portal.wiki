@@ -1,4 +1,4 @@
-Welcome to the ExtremeXP-portal wiki!
+![Alt text](http://extremexp.eu/wp-content/uploads/2023/04/logo-crop.png)
 
 Here is the list of already deployed prototypes: 
 
