@@ -2,4 +2,4 @@
 
 Here is the list of already deployed prototypes: 
 
-* <a href="ttp://145.108.225.19:7001" target="_blank">ExtremeXP Portal</a>: Single access point for the different services of the ExtremeXP framework.
+* <a href="http://145.108.225.19:7001" target="_blank">ExtremeXP Portal</a>: Single access point for the different services of the ExtremeXP framework.
