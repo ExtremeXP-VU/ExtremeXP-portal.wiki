@@ -11,3 +11,9 @@ Here is the list of already deployed prototypes:
 * Description: Online textual editor for creating experiment specifications in the Domain-Specific Language (DSL) of ExtremeXP.
 * Access: https://ide.expvis.smartarch.cz/?folder=/home/user/workspace
 * Credentials: Password: "xxp-cuni"
+
+### Visualization Dashboard
+* Description: Single page for visualizing results from ExtremeXP experiments, including visualizing metrics of workflows in an experiment, comparing workflows within an experiment, comparing experiments with each other, and viewing explainability results.
+* Access: https://extreme-viz.pulsar.imsi.athenarc.gr/ideko
+* Credentials: None needed (for now at least)
+
