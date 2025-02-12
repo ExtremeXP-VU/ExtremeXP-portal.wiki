@@ -1,6 +1,8 @@
 ![Alt text](http://extremexp.eu/wp-content/uploads/2023/04/logo-crop.png)
 
-Here is the list of already deployed prototypes: 
+Welcome to the online documentation of the ExtremeXP framework, developed within the [ExtremeXP EU project](http://extremexp.eu). 
+
+Here is a list of already developed components: 
 
 ### ExtremeXP Portal
 * Description: Single access point for the different core services of the ExtremeXP framework.
