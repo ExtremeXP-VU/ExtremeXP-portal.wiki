@@ -20,7 +20,7 @@ Here is a list of already developed components:
 * Credentials: None needed (for now at least)
 
 ### Data abstraction layer
-* Description: The data abstraction layer stores, retrieves, and queries ExtremeXP workflows. The endpoints are designed for use by the ExtremeXP engine and visualization modules. To access the API, include an access token in the request header as a key-value pair: 
+* Description: The data abstraction layer API stores, retrieves, and queries ExtremeXP workflows. The API endpoints are designed for use by the ExtremeXP engine and visualization modules. To access the API, include an access token in the request header as a key-value pair: 
 
     ```json
        "access-token": "<YOUR API ACCESS TOKEN>"
