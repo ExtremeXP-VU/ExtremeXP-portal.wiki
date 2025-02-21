@@ -19,3 +19,7 @@ Here is a list of already developed components:
 * Access: https://extreme-viz.pulsar.imsi.athenarc.gr/ideko
 * Credentials: None needed (for now at least)
 
+### Data abstraction layer
+* Description:
+* Access:
+* Credentials: 
