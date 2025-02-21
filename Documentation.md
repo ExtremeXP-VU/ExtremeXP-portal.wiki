@@ -20,6 +20,15 @@ Here is a list of already developed components:
 * Credentials: None needed (for now at least)
 
 ### Data abstraction layer
-* Description:
-* Access:
-* Credentials: 
+* Description: The data abstraction layer stores, retrieves, and queries ExtremeXP workflows. The endpoints are designed for use by the ExtremeXP engine and visualization modules. To access the API, include an access token in the request header as a key-value pair: 
+
+    ```json
+       "access-token": "<YOUR API ACCESS TOKEN>"
+    ```
+    
+    The base URL for all API requests is: https://api.expvis.smartarch.cz/api/
+    
+    For complete API documentation and detailed usage instructions, visit https://documenter.getpostman.com/view/37096355/2sA3sAio7d
+
+* Access: Once the credential is received, visit this page: https://expvis.smartarch.cz/login, and then go to `Account` / `API` / `Generate access-token` to have the access-token.
+* Credentials: to receive a username and password, contact Milad Abdullah (CUNI) at [milad.abdullah@matfyz.cuni.cz](mailto:milad.abdullah@matfyz.cuni.cz)
