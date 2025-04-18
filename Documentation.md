@@ -6,8 +6,8 @@ Here is a list of already developed components:
 
 ### ExtremeXP Portal
 * Description: Single access point for the different core services of the ExtremeXP framework.
-* Link: http://145.108.225.19:7001
-* Credentials: user: "test", password: "test" (or register a new user via the _Register_ tab)
+* Link: http://145.108.225.19
+* Credentials: register a new user via the _Register_ tab, then login via the _Login_ tab
 
 ### DSL Editor
 * Description: Online textual editor for creating experiment specifications in the Domain-Specific Language (DSL) of ExtremeXP.
